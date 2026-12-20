@@ -1,0 +1,54 @@
+- <i>Toward a Rockafellar theorem for quasi-convex functions</i>, Optimization and Equilibrium Problems, Università Mediterranea di Reggio Calabria, May 21–22, 2026.
+- <i>Dissociazione molecolare in alcuni modelli della teoria dei funzionali della densità (Density Functional Theory o DFT)</i>, XXXIV Convegno Nazionale di Calcolo delle Variazioni, Riccione, February 10–14, 2025.
+- <i>Quasi-convex variants of Rockafellar's theorem and applications</i>, 2024 Xi'an International Conference on Convex Geometry and Related Topics, Xi'an (China), November 7–13, 2024.
+- <i>Optimality conditions and structure of optimizers in $L^\infty$ optimal transport problems</i>, Nonlinear PDEs, Calculus of Variations and applications, University of Sussex, Brighton, June 24–26, 2024.
+- <i>A minimalist approach to entropic approximations of optimal transport problems</i>, 46ème Congrès National d'Analyse Numérique, Le Bois-Plage-en-Ré, Île de Ré, May 27–31, 2024.
+- <i>The relaxation of optimal transport cost with Coulomb pointwise cost</i>, Advances in Nonlinear Analysis and Optimization, International Centre for Scientific Culture “E. Majorana”, Erice, May 23–29, 2024.
+- <i>A minimalist approach to entropic approximations of optimal transport problems</i>, 50 anni di Calcolo delle Variazioni, Pisa, May 20–24, 2024.
+- <i>Dissociazione di molecole in diversi modelli della Density Functional Theory</i>, Weekend di Calcolo delle Variazioni, Montecatini, November 26–27, 2022.
+- <i>The sufficiency of $c$-cyclical monotonicity for optimality of transport plans</i>, [Gradient flows face-to-face]², L'Aquila, September 12–15, 2022.
+- <i>The sufficiency of $c$-cyclical monotonicity for optimality of transport plans</i>, Optimal transport and uncertainty, Napoli, September 6–7, 2022.
+- <i>$L^\infty$-optimal transport for a class of strictly quasiconvex cost functions</i>, Recent advances in the Calculus of Variations in $L^\infty$, Reading (UK), July 13–14, 2022.
+- <i>Optimal transport, wave functions and single electron densities</i>, Optimal transport and uncertainty, Pisa, November 26, 2021.
+- <i>A property of absolute minimizers in Calculus of Variations and of solutions of the Aronsson–Euler equation</i>, $L^\infty$ and constrained variational problems, Roma, May 19–21, 2021.
+- <i>The relaxation of the Coulomb multi-marginal optimal transport cost and applications</i>, Session Optimal Transport and Applications, 2020 Canadian Mathematical Society Winter Meeting, Montréal, December 4–7, 2020.
+- <i>Multi-marginal optimal transport and a ionization problem</i>, Sezione S4 Calcolo delle Variazioni e Controllo, XXI Congresso dell'Unione Matematica Italiana, Pavia, September 2–7, 2019.
+- <i>Duality in $W_\infty$ optimal transport and a property of absolute minimizers</i>, Nonlinear Averaging and PDEs, on the occasion of the 60th birthday of J. Manfredi, Levico Terme, June 19–22, 2019.
+- <i>What is multi-marginal optimal transportation and why it is interesting – and difficult</i> (selected talk), Optimal Transport Methods in Density Functional Theory, BIRS, Banff (Canada), January 27 – February 1, 2019.
+- <i>Optimal transport and a dissociating limit in Density Functional Theory</i>, Optimal Transport and Application, Centro De Giorgi, SNS, Pisa, November 12–16, 2018.
+- <i>Duality and Optimality Conditions in Optimal Transport and Rockafellar Theorem</i>, Joint Meeting of UMI-SIMAI-PTM (Session 14), Wrocław (Poland), September 17–20, 2018.
+- <i>Approximation of wave functions by transport plans and applications</i>, Optimal Transport meets Density Functional Theory, University of Jyväskylä (Finland), May 31 – June 2, 2017.
+- <i>On Multimarginal Optimal Transportation with Coulomb Cost</i>, ERC conference on Optimal Transportation and Applications, Centro De Giorgi, SNS, Pisa, November 7–11, 2016.
+- <i>Multimarginal optimal transport problem. Basic theory, open problems and applications</i>, advanced course in the school Optimal Transport in the Applied Sciences, Special Semester on New Trends in Calculus of Variations, RICAM, Linz, October 13 – December 12, 2014.
+- <i>Limit as $p\to\infty$ of the $p$-Laplacian ground state and optimal transportation problems</i>, Oberwolfach Mini-Workshop: The $p$-Laplacian Operator and Applications, Oberwolfach (Germany), February 10–16, 2013.
+- <i>Optimal Transportation Problems and Electronic Density Functional Theory</i>, V Trilateral Meeting Australia-Italy-Taiwan, Wollongong (Australia), December 3–7, 2012.
+- <i>The twist condition and existence of transport maps (sometimes non optimal)</i>, Optimal Transport (to) Orsay, Orsay (France), June 18–22, 2012.
+- <i>The twist condition and existence of transport maps (sometimes non optimal)</i>, International conference Monge-Kantorovich optimal transportation problem, transport metrics and their applications, dedicated to the centenary of L. V. Kantorovich, Euler International Mathematical Institute, St. Petersburg (Russia), June 4–7, 2012.
+- <i>Existence and duality for $L^\infty$-optimal transport</i>, Optimal Transport, algorithms and applications, Institut Henri Poincaré, Paris, June 7–9, 2011.
+- <i>Existence and duality for $L^\infty$-optimal transport</i>, Recent Development on $L^\infty$-Variational Problems and Associated Nonlinear Partial Differential Equation, University of Kentucky, Lexington, May 12–14, 2011.
+- <i>Le problème de Monge en dimension $d$ pour des normes générales</i>, Séminaire Parisien d'Optimisation, Institut Henri Poincaré, Paris, November 15, 2010.
+- <i>The Monge Problem in $\mathbb R^d$</i>, Emerging Problems in Nonlinear Analysis and Differential Equations: Advances in Theory and Applications, Glasgow (UK), June 1–4, 2010.
+- <i>The Monge Problem in $\mathbb R^d$</i>, Optimization and stochastic methods for spatially distributed information, St. Petersburg (Russia), May 11–15, 2010.
+- <i>Existence of optimal transportation maps: a short survey, a theorem and some open problems</i>, Partial Differential Equations, optimal design and numerics, Benasque (Spain), August 23 – September 4, 2009.
+- <i>Nonlinear eigenvalues for the $p$-Laplacian, the $\infty$-Laplacian and optimal transport</i>, Functional Analysis: Method and Applications (FAMA'08), Amantea (CS), June 4–7, 2008.
+- <i>Optimal transportation problems in some sand-piles model</i>, Sixièmes Journées Franco-Chiliennes d'Optimisation, La Londe les Maures (France), May 19–21, 2008.
+- <i>Local solutions and existence of optimal transport maps for the $W_\infty$ Wasserstein distance. Applications to more classical Monge problems</i>, Franco-Australian Micro-Workshop on Optimal Transportation, Nice (France), October 8–9, 2007.
+- <i>Local solutions and existence of optimal transport maps for the $W_\infty$ Wasserstein distance. Extensions to more classical Monge problems</i>, MSRI, Berkeley, July 2007.
+- <i>Optimal transportation of certain distributions and applications</i>, Optimal transport: Theory and Applications, Centro di Ricerca Matematica “Ennio De Giorgi”, Pisa, November 14–18, 2006.
+- <i>Asymptotic behavior of non linear eigenvalue problems involving $p$-Laplacian type operators</i>, Geometric Analysis and PDEs, Napoli, September 1–4, 2006.
+- <i>The Monge-Kantorovich problem for certain distributions and applications</i>, Optimal transportation and geometric PDEs, Nice (France), June 15–18, 2006.
+- <i>Minimal measures, one-dimensional currents and the Monge-Kantorovich problem</i>, University of Wisconsin at Madison, November 9, 2005 (invited by X. Chen and A. Li).
+- <i>Geometric characterizations of absolute minimizers for supremal functionals</i>, University of California at Santa Barbara, November 5, 2005 (invited by M. Crandall).
+- <i>Optimal transport problems and Lagrangian flows</i>, Analytical and Stochastic Fluid Dynamics, MSRI, Berkeley, October 2005.
+- <i>Asymptotic behavior of two non linear eigenvalues problems involving $p$-Laplacian type operators</i>, Nonlinear elliptic P.D.E. and applications, MSRI, Berkeley, September 14, 2005.
+- <i>Stability of absolute minimizers in the homogenization of supremal functionals and applications</i>, Midnight Sun Narvik Conference on Multiscale Problems and Asymptotic Analysis, Narvik (Norway), July 2004.
+- <i>Mather's minimal measures and Monge-Kantorovich problems</i>, Optimal Transport Theory and Applications, Scuola Normale Superiore, Pisa, October 9–12, 2003.
+- <i>Transport densities</i>, Calculus of Variations, Optimal Transport, Constrained Optimization, Shape Optimization, Applications, Le Bourget du Lac, Savoy (France), June 10–13, 2003.
+- <i>Local Minimizers for a Class of Functionals Involving the Essential Supremum</i>, Young Researchers Workshop, Skodsborg (Copenhagen, Denmark), May 31 – June 2, 2002.
+- <i>Existence of absolute minimizers in the $L^\infty$ calculus of variations</i>, Problems and Perspectives on the Calculus of Variations: Physics, Economics and Geometry, Fields Institute, Toronto (Canada), August 20–25, 2001.
+- <i>A new approach to the homogenization of variational problems with convex constraints on the gradients</i>, International Conference on Homogenization, Napoli, June 23–27, 2001.
+- <i>On the basic problem of Calculus of Variations in $L^\infty$</i>, École Polytechnique, Palaiseau (France), May 2001.
+- <i>A $p$-Laplacian approximation of some shape optimization problem</i>, Mass Transport Problems, Shape Optimization and Weak Geometrical Structures, Scuola Normale Superiore, Pisa, October 26–28, 2000.
+- <i>Topological equivalence of some variational problem associated to distances</i>, F.G.I. French Italian German conference on Optimization, Montpellier (France), September 4–8, 2000.
+- <i>Convexity and Semicontinuity of some nonlocal Integral Functionals</i>, Carnegie Mellon University, Pittsburgh, May 1998 (invited by D. Kinderlehrer).
+- <i>Morse-Sard Theorem in Sobolev Spaces</i>, University of Pittsburgh, April 1998 (invited by J. J. Manfredi).
